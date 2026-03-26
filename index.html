@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Midwest Mobile Polishing</title>
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Arial,sans-serif;background:#0a0a0c;color:#fff}
+.container{max-width:1100px;margin:auto;padding:20px}
+header{display:flex;justify-content:space-between;align-items:center}
+.logo{font-weight:800;font-size:22px}
+.logo span{color:#d4af37}
+.btn{padding:12px 18px;border-radius:10px;background:#d4af37;color:#000;text-decoration:none;margin-right:10px}
+.hero{height:85vh;display:flex;align-items:center;background:
+linear-gradient(rgba(0,0,0,0.6),rgba(0,0,0,0.9)),
+url('hero.jpg') center/cover}
+.hero h1{font-size:40px;margin-bottom:10px}
+.hero p{color:#ccc;margin-bottom:20px}
+
+.section{padding:60px 0}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.card{background:#141417;padding:20px;border-radius:15px}
+.card h3{color:#d4af37;margin-bottom:10px}
+
+.slider{margin-bottom:30px}
+.slider-box{position:relative;overflow:hidden;border-radius:12px}
+.slider img{width:100%}
+.overlay{position:absolute;top:0;left:0;width:50%;height:100%;overflow:hidden}
+.range{width:100%}
+
+footer{text-align:center;color:#888;padding:20px}
+
+@media(max-width:700px){
+.grid{grid-template-columns:1fr}
+.hero h1{font-size:28px}
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+<header>
+<div class="logo">MIDWEST <span>POLISHING</span></div>
+<div>
+<a href="tel:+18189410017" class="btn">Call</a>
+<a href="sms:+18189410017" class="btn">Text</a>
+</div>
+</header>
+</div>
+
+<section class="hero">
+<div class="container">
+<h1>Mobile Polishing & Paint Correction</h1>
+<p>We come to you — WI, IL, West MI<br>
+Restore shine • Remove scratches • Headlight restoration</p>
+<a href="tel:+18189410017" class="btn">Call Now</a>
+<a href="sms:+18189410017" class="btn">Text Now</a>
+</div>
+</section>
+
+<section class="section">
+<div class="container">
+<h2 style="text-align:center;margin-bottom:30px">Services</h2>
+
+<div class="grid">
+<div class="card"><h3>Car Polishing</h3><p>Deep gloss & shine</p></div>
+<div class="card"><h3>Paint Correction</h3><p>Remove swirls & defects</p></div>
+<div class="card"><h3>Scratch Removal</h3><p>Fix paint damage</p></div>
+<div class="card"><h3>Headlight Restoration</h3><p>Clear & bright lights</p></div>
+</div>
+
+</div>
+</section>
+
+<section class="section" style="background:#111">
+<div class="container">
+<h2 style="text-align:center;margin-bottom:30px">Get a Quote</h2>
+
+<p style="text-align:center;color:#ccc">Send photos for fast estimate</p>
+
+<div style="text-align:center;margin-top:20px">
+<a href="sms:+18189410017" class="btn">Text for Quote</a>
+<a href="tel:+18189410017" class="btn">Call</a>
+</div>
+
+</div>
+</section>
+
+<section class="section">
+<div class="container">
+<h2 style="text-align:center;margin-bottom:30px">Before / After</h2>
+
+<div class="slider">
+<div class="slider-box">
+<img src="before1.jpg">
+<div class="overlay" id="o1"><img src="after1.jpg"></div>
+</div>
+<input type="range" min="0" max="100" value="50" class="range" oninput="move(this,'o1')">
+</div>
+
+<div class="slider">
+<div class="slider-box">
+<img src="before2.jpg">
+<div class="overlay" id="o2"><img src="after2.jpg"></div>
+</div>
+<input type="range" min="0" max="100" value="50" class="range" oninput="move(this,'o2')">
+</div>
+
+<div class="slider">
+<div class="slider-box">
+<img src="before3.jpg">
+<div class="overlay" id="o3"><img src="after3.jpg"></div>
+</div>
+<input type="range" min="0" max="100" value="50" class="range" oninput="move(this,'o3')">
+</div>
+
+</div>
+</section>
+
+<script>
+function move(el,id){
+document.getElementById(id).style.width=el.value+"%";
+}
+</script>
+
+<footer>
+© 2026 Midwest Mobile Polishing
+</footer>
+
+</body>
+</html>
